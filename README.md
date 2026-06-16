@@ -228,7 +228,7 @@ This project is provided as-is for educational and research purposes. See LICENS
 
 **Kalyan Murapaka**
 
-- GitHub: [@KalyanMurapaka45](https://github.com/KalyanMurapaka45)
+- GitHub: [@ValaZohaib](https://github.com/vala-zohaib)
 
 ## 🤝 Contributing
 
